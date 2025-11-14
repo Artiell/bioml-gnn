@@ -1,5 +1,5 @@
 # 🧠 Projet GNN — Prédiction de liens  
-### Réalisé dans un cadre universitaire  
+### Projet réalisé *dans un cadre universitaire* à l’Université Claude Bernard Lyon 1  
 ### Travail mené à deux : **Corroller Nathan** & **ABIDA Youssef**
 
 ## 🎓 Contexte
