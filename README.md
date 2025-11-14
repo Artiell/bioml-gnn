@@ -1,14 +1,14 @@
-# Projet GNN — Prédiction de liens  
+# 🧠 Projet GNN — Prédiction de liens  
 ### Réalisé dans un cadre universitaire  
 ### Travail mené à deux : **Corroller Nathan** & **ABIDA Youssef**
 
-## Contexte
+## 🎓 Contexte
 Ce projet a été réalisé **à deux**, dans le cadre du cursus universitaire à l’**Université Claude Bernard Lyon 1**.  
 Il s’inscrit dans une démarche d’exploration de méthodes basées sur les **Graph Neural Networks (GNN)** appliquées à un graphe d’aéroports enrichi (coordonnées, population, connectivité).
 
 ---
 
-## Objectif du projet
+## 🎯 Objectif du projet
 L’objectif principal était d’évaluer la capacité de modèles GNN à **prédire des liens manquants** entre aéroports, en se basant sur :
 
 - la structure du graphe,
@@ -20,7 +20,7 @@ La tâche est évaluée avec les métriques classiques :
 
 ---
 
-## Données & Prétraitement
+## 📊 Données & Prétraitement
 - Graphe : **3363 nœuds**, **13547 arêtes**.  
 - Attributs utilisés : longitude, latitude, population.  
 - Prétraitement :
@@ -32,7 +32,7 @@ Reproductibilité garantie via un *set_seed(42)*.
 
 ---
 
-## Modèles testés
+## 🧩 Modèles testés
 Nous avons comparé **4 modèles** :
 
 | Modèle | Encodeur | Type |
@@ -46,7 +46,7 @@ Les architectures variationnelles ajoutent un terme de **divergence KL**.
 
 ---
 
-## Optimisation des hyperparamètres
+## 🔧 Optimisation des hyperparamètres
 Nous avons utilisé **Optuna (optimisation bayésienne)** afin de maximiser simultanément :
 
 - **AUC**  
@@ -63,7 +63,7 @@ Pareto-front utilisé pour sélectionner les modèles offrant les meilleurs comp
 
 ---
 
-## Résultats principaux
+## 🏆 Résultats principaux
 Les meilleurs scores obtenus sont :
 
 | Modèle | AUC (test) | AP (test) |
@@ -77,7 +77,7 @@ Les meilleurs scores obtenus sont :
 
 ---
 
-## Étude d’ablation
+## 🧪 Étude d’ablation
 Trois variantes du GCN-GAE ont été testées :
 
 | Variante | Description | AUC | AP |
@@ -93,7 +93,7 @@ Trois variantes du GCN-GAE ont été testées :
 
 ---
 
-## Conclusion
+## 🧭 Conclusion
 Ce projet, **réalisé à deux dans un cadre universitaire**, a permis de :
 
 - comparer plusieurs architectures GNN (GCN, GAT, GAE, VGAE),  
